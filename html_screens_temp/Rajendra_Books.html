@@ -1,0 +1,272 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>RAJENDRA | Curated Literary Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#c39935",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-container": "#473300",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#eec058",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#ffdf9f",
+              "primary-fixed": "#ffdeac",
+              "primary-container": "#c9963a",
+              "on-tertiary-fixed-variant": "#5b4300",
+              "on-primary-fixed": "#281900",
+              "on-tertiary-fixed": "#261a00",
+              "secondary-container": "#fbd9c5",
+              "surface-container-highest": "#e5e2dd",
+              "background": "#fcf9f4",
+              "surface-container-high": "#ebe8e3",
+              "surface-bright": "#fcf9f4",
+              "on-error-container": "#93000a",
+              "surface-container": "#f0ede9",
+              "on-secondary-container": "#775d4e",
+              "on-background": "#1c1c19",
+              "inverse-on-surface": "#f3f0eb",
+              "secondary": "#72594a",
+              "primary-fixed-dim": "#f5bd5d",
+              "on-surface": "#1c1c19",
+              "outline-variant": "#d3c4b1",
+              "on-surface-variant": "#4f4537",
+              "inverse-surface": "#31302d",
+              "primary": "#7e5700",
+              "error": "#ba1a1a",
+              "surface-tint": "#7e5700",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#f6f3ee",
+              "on-secondary-fixed": "#29170c",
+              "surface-variant": "#e5e2dd",
+              "surface-dim": "#dcdad5",
+              "on-primary-fixed-variant": "#604100",
+              "tertiary": "#795900",
+              "surface": "#fcf9f4",
+              "inverse-primary": "#f5bd5d",
+              "secondary-fixed": "#fedcc8",
+              "on-primary-container": "#4a3100",
+              "on-secondary-fixed-variant": "#594234",
+              "secondary-fixed-dim": "#e1c0ad",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "outline": "#817565"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcf9f4; color: #1c1c19; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .book-card:hover .cart-overlay { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-slate-900/80 backdrop-blur-xl no-border shadow-sm shadow-stone-200/20 dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="text-2xl font-serif font-bold text-stone-900 dark:text-stone-100 flex items-center gap-2" style="">
+                RAJENDRA
+            </div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-serif tracking-tight text-lg text-amber-700 dark:text-amber-500 border-b-2 border-amber-700 dark:border-amber-500 pb-1 ease-in-out duration-300" href="#" style="">Home</a>
+<a class="font-serif tracking-tight text-lg text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors ease-in-out duration-300" href="#" style="">Books</a>
+<a class="font-serif tracking-tight text-lg text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors ease-in-out duration-300" href="#" style="">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:opacity-80 transition-all duration-300 ease-in-out scale-[0.99] active:scale-95 text-stone-600" style="">
+<span class="material-symbols-outlined" style="">dark_mode</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 ease-in-out scale-[0.99] active:scale-95 text-stone-600" style="">
+<span class="material-symbols-outlined" style="">search</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 ease-in-out scale-[0.99] active:scale-95 text-stone-600" style="">
+<span class="material-symbols-outlined" style="">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col md:flex-row items-center pt-20 px-8 md:px-16 overflow-hidden">
+<div class="w-full md:w-1/2 flex flex-col items-start gap-8 z-10 py-12 md:py-0">
+<span class="font-label text-xs tracking-[0.2em] text-primary font-semibold uppercase" style="">Est. 2015 — Curated Editions</span>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl leading-[1.1] text-on-surface" style="">
+                    There is no friend as loyal as a book.
+                </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-md leading-relaxed" style="">
+                    Curated books for every curious mind. Discover a heritage of storytelling and premium craft.
+                </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-lg font-medium shadow-xl shadow-primary/10 hover:opacity-90 transition-all active:scale-95" style="">
+                        Explore Books
+                    </button>
+<button class="border border-outline-variant/30 text-on-surface px-8 py-4 rounded-lg font-medium hover:bg-surface-container transition-all active:scale-95" style="">
+                        Our Story
+                    </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative h-[500px] md:h-screen flex items-center justify-center">
+<div class="absolute inset-0 bg-surface-container-low -z-10 translate-x-12 translate-y-12"></div>
+<img alt="Linen-bound premium books" class="w-full h-[80%] object-cover shadow-2xl rounded-sm" data-alt="A stack of minimalist premium linen-bound books with gold foil lettering resting on a textured cream surface with soft afternoon sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADQsQwpn-eUBMRkqSVqURmlC_BZTGqfBd2JbJSpR3nsOR0Er9qiDXsG-oXcB-WaHkyY7AiXtlMOYniNeDoYI8BC9RdYizr6N0upki17Ta-7MydZ3OH0QjMxqU20tAyxkHVHKhx5Gx3VVvtcOq0UFZ2o9pNBaowW7uKqi3haXcn7vVzRjxJLjgQJPcr0OdgMXTdJK4IbEWg7P9dwrl_1mgd9SvzSq954fWfCFenSabPtcuRlZvwyul5XtnEDkx5tt7gusXyPrA9NVUP" style="">
+</div>
+</section>
+<!-- Stats Row -->
+<section class="bg-surface-container-low py-16 px-8 border-y border-outline-variant/10">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center md:border-r border-outline-variant/20 last:border-0">
+<p class="font-headline text-4xl text-primary mb-2" style="">500+</p>
+<p class="font-label text-xs tracking-widest text-on-surface-variant uppercase" style="">Curated Titles</p>
+</div>
+<div class="text-center md:border-r border-outline-variant/20 last:border-0">
+<p class="font-headline text-4xl text-primary mb-2" style="">10+ Years</p>
+<p class="font-label text-xs tracking-widest text-on-surface-variant uppercase" style="">of Heritage</p>
+</div>
+<div class="text-center">
+<p class="font-headline text-4xl text-primary mb-2" style="">1000+</p>
+<p class="font-label text-xs tracking-widest text-on-surface-variant uppercase" style="">Happy Readers</p>
+</div>
+</div>
+</section>
+<!-- Collection Section -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-label text-xs tracking-[0.2em] text-primary uppercase mb-3 block" style="">Volume III</span>
+<h2 class="font-headline text-4xl text-on-surface" style="">Current Collection</h2>
+</div>
+<a class="text-primary font-medium flex items-center gap-2 hover:gap-4 transition-all" href="#" style="">
+                    View Archive <span class="material-symbols-outlined" style="">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="group book-card">
+<div class="relative bg-surface-container h-[400px] mb-6 overflow-hidden rounded-sm transition-transform duration-500 group-hover:-translate-y-2">
+<img alt="Echoes of Silence" class="w-full h-full object-cover" data-alt="Elegant minimalist book cover with abstract cream waves on a dark blue linen texture background" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCjDIc8zggZK5mDVDReJY5ETqLfCXaUyjsFw&amp;s" style="">
+<div class="cart-overlay absolute inset-0 bg-on-surface/40 flex items-center justify-center opacity-0 transition-all duration-300 translate-y-4">
+<button class="bg-surface text-on-surface px-6 py-3 rounded-full flex items-center gap-2 font-medium shadow-lg" style="">
+<span class="material-symbols-outlined text-sm" style="">shopping_bag</span> Add to Cart
+                            </button>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1" style="">Amara Vance</p>
+<h3 class="font-headline text-lg text-on-surface mb-2" style="">ONE INDAIN GIRL</h3>
+<p class="text-primary font-medium" style="">₹100</p>
+</div>
+<!-- Card 2 -->
+<div class="group book-card">
+<div class="relative bg-surface-container h-[400px] mb-6 overflow-hidden rounded-sm transition-transform duration-500 group-hover:-translate-y-2">
+<img alt="The Arch of Time" class="w-full h-full object-cover" data-alt="Antique leather bound book with intricate gold embossing resting on a dark mahogany wooden table" src="https://m.media-amazon.com/images/I/617lxveUjYL.jpg" style="">
+<div class="cart-overlay absolute inset-0 bg-on-surface/40 flex items-center justify-center opacity-0 transition-all duration-300 translate-y-4">
+<button class="bg-surface text-on-surface px-6 py-3 rounded-full flex items-center gap-2 font-medium shadow-lg" style="">
+<span class="material-symbols-outlined text-sm" style="">shopping_bag</span> Add to Cart
+                            </button>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1" style="">Clement Thorne</p>
+<h3 class="font-headline text-lg text-on-surface mb-2" style="">The ALCHEMIST</h3>
+<p class="text-primary font-medium" style="">₹100</p>
+</div>
+<!-- Card 3 -->
+<div class="group book-card">
+<div class="relative bg-surface-container h-[400px] mb-6 overflow-hidden rounded-sm transition-transform duration-500 group-hover:-translate-y-2">
+<img alt="Geometric Solace" class="w-full h-full object-cover" data-alt="Modern book with a stark white cover and a single gold foil circle in the center" src="https://m.media-amazon.com/images/I/71HJj3XmheL._AC_UF1000,1000_QL80_.jpg" style="">
+<div class="cart-overlay absolute inset-0 bg-on-surface/40 flex items-center justify-center opacity-0 transition-all duration-300 translate-y-4">
+<button class="bg-surface text-on-surface px-6 py-3 rounded-full flex items-center gap-2 font-medium shadow-lg" style="">
+<span class="material-symbols-outlined text-sm" style="">shopping_bag</span> Add to Cart
+                            </button>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1" style="">Liora Sage</p>
+<h3 class="font-headline text-lg text-on-surface mb-2" style="">RICH DAD POOR DAD</h3>
+<p class="text-primary font-medium" style="">₹100</p>
+</div>
+<!-- Card 4 -->
+<div class="group book-card">
+<div class="relative bg-surface-container h-[400px] mb-6 overflow-hidden rounded-sm transition-transform duration-500 group-hover:-translate-y-2">
+<img alt="Verdant Legacy" class="w-full h-full object-cover" data-alt="Botanical themed book cover with delicate ink sketches of ferns on high-quality cream paper" src="https://res.cloudinary.com/bloomsbury-atlas/image/upload/w_568,c_scale,dpr_1.5/jackets/9789382951711.jpg" style="">
+<div class="cart-overlay absolute inset-0 bg-on-surface/40 flex items-center justify-center opacity-0 transition-all duration-300 translate-y-4">
+<button class="bg-surface text-on-surface px-6 py-3 rounded-full flex items-center gap-2 font-medium shadow-lg" style="">
+<span class="material-symbols-outlined text-sm" style="">shopping_bag</span> Add to Cart
+                            </button>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1" style="">Julian Reed</p>
+<h3 class="font-headline text-lg text-on-surface mb-2" style="">YOU CAN WIN</h3>
+<p class="text-primary font-medium" style="">₹100</p>
+</div>
+</div>
+</section>
+<!-- Newsletter & Studio Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 mt-20">
+<!-- Newsletter -->
+<div class="bg-surface-container p-12 md:p-24 flex flex-col justify-center items-start">
+<h2 class="font-headline text-4xl text-on-surface mb-6" style="">Receive Curated Recommendations</h2>
+<p class="font-body text-on-surface-variant mb-10 max-w-sm" style="">Join our inner circle for early access to rare editions and literary insights from our curators.</p>
+<form class="w-full max-w-md flex flex-col sm:flex-row gap-4">
+</form>
+</div>
+<!-- Studio -->
+<div class="relative min-h-[500px] group overflow-hidden">
+<img alt="London Studio" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxurious dark academia library with floor to ceiling bookshelves, leather armchairs, and warm glowing lamps" src="https://media.istockphoto.com/id/1389125849/photo/bookstore-full-of-books-makes-for-better-everyday-life.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=DrRI2N21momwNxbkLZhl1SLVqgO5ypLCuepUPadq8LI=" style="">
+<div class="absolute inset-0 bg-stone-900/40 flex flex-col justify-end p-12 md:p-24 backdrop-blur-[2px]">
+<span class="font-label text-xs tracking-widest text-amber-500 uppercase mb-4" style="">Location</span>
+<h2 class="font-headline text-4xl text-stone-100 mb-6" style="">Visit Our London Studio</h2>
+<p class="text-stone-300 font-body max-w-sm mb-8" style="">Experience our collection in person at our flagship studio in Marylebone.</p>
+<a class="text-stone-100 font-medium flex items-center gap-2 hover:underline" href="#" style="">
+                        Get Directions <span class="material-symbols-outlined" style="">location_on</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full mt-20 bg-stone-900 dark:bg-black tonal-shift flat no-shadows">
+<div class="flex flex-col md:flex-row justify-between items-start p-12 w-full">
+<div class="mb-12 md:mb-0">
+<div class="text-xl font-serif font-bold text-stone-100 mb-6" style="">RAJENDRA</div>
+<p class="font-serif text-sm tracking-wide text-stone-400 max-w-xs leading-relaxed" style="">
+                    Purveyors of fine literature and curated editions. Based in London, serving the global literary community since 2015.
+                </p>
+</div>
+<div class="flex flex-col md:flex-row gap-16">
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs tracking-[0.2em] text-amber-500 uppercase" style="">Navigation</span>
+<a class="font-serif text-sm tracking-wide text-amber-500 font-bold opacity-90 hover:opacity-100" href="#" style="">Home</a>
+<a class="font-serif text-sm tracking-wide text-stone-400 hover:text-stone-100 transition-colors opacity-90 hover:opacity-100" href="#" style="">Books</a>
+<a class="font-serif text-sm tracking-wide text-stone-400 hover:text-stone-100 transition-colors opacity-90 hover:opacity-100" href="#" style="">About</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs tracking-[0.2em] text-amber-500 uppercase" style="">Follow</span>
+<a class="font-serif text-sm tracking-wide text-stone-400 hover:text-stone-100 transition-colors opacity-90 hover:opacity-100" href="#" style="">Instagram</a>
+<a class="font-serif text-sm tracking-wide text-stone-400 hover:text-stone-100 transition-colors opacity-90 hover:opacity-100" href="#" style="">Journal</a>
+<a class="font-serif text-sm tracking-wide text-stone-400 hover:text-stone-100 transition-colors opacity-90 hover:opacity-100" href="#" style="">Press</a>
+</div>
+</div>
+</div>
+<div class="px-12 pb-12 pt-8 border-t border-stone-800 flex justify-between items-center">
+<span class="font-serif text-sm tracking-wide text-stone-400" style="">2025 RAJENDRA Books. All rights reserved.</span>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-stone-400 text-sm hover:text-amber-500 cursor-pointer transition-all" style="">public</span>
+<span class="material-symbols-outlined text-stone-400 text-sm hover:text-amber-500 cursor-pointer transition-all" style="">policy</span>
+</div>
+</div>
+</footer>
+</body></html>

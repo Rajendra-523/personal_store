@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-container": "#775d4e",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#c39935",
+              "surface-bright": "#fcf9f4",
+              "surface-tint": "#7e5700",
+              "primary-container": "#c9963a",
+              "surface-container-low": "#f6f3ee",
+              "inverse-on-surface": "#f3f0eb",
+              "surface-container": "#f0ede9",
+              "on-primary-fixed": "#281900",
+              "surface-dim": "#dcdad5",
+              "secondary-container": "#fbd9c5",
+              "error": "#ba1a1a",
+              "inverse-primary": "#f5bd5d",
+              "outline-variant": "#d3c4b1",
+              "on-tertiary-fixed": "#261a00",
+              "on-primary-fixed-variant": "#604100",
+              "surface": "#fcf9f4",
+              "surface-container-highest": "#e5e2dd",
+              "primary": "#7e5700",
+              "secondary-fixed": "#fedcc8",
+              "surface-container-high": "#ebe8e3",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#ffdf9f",
+              "surface-variant": "#e5e2dd",
+              "on-surface-variant": "#4f4537",
+              "on-background": "#1c1c19",
+              "tertiary": "#795900",
+              "on-tertiary-fixed-variant": "#5b4300",
+              "primary-fixed": "#ffdeac",
+              "primary-fixed-dim": "#f5bd5d",
+              "secondary-fixed-dim": "#e1c0ad",
+              "secondary": "#72594a",
+              "on-surface": "#1c1c19",
+              "outline": "#817565",
+              "tertiary-fixed-dim": "#eec058",
+              "on-primary-container": "#4a3100",
+              "on-tertiary-container": "#473300",
+              "inverse-surface": "#31302d",
+              "on-secondary-fixed": "#29170c",
+              "background": "#fcf9f4",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#594234",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+      }
+      body {
+        background-color: #fcf9f4;
+        color: #1c1c19;
+      }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-[#1A1A2E]/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-2 text-xl font-bold font-serif text-[#1c1c19] dark:text-[#F0E6D3]">
+<span class="material-symbols-outlined text-[#7e5700] dark:text-[#D4A843]">menu_book</span>
+                RAJENDRA
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-serif text-[#1c1c19] dark:text-[#F0E6D3] uppercase tracking-widest text-sm text-[#1c1c19] dark:text-[#F0E6D3] hover:text-[#7e5700] dark:hover:text-[#D4A843] transition-colors duration-300" href="#">Home</a>
+<a class="font-serif text-[#1c1c19] dark:text-[#F0E6D3] uppercase tracking-widest text-sm text-[#1c1c19] dark:text-[#F0E6D3] hover:text-[#7e5700] dark:hover:text-[#D4A843] transition-colors duration-300" href="#">Books</a>
+<a class="font-serif text-[#1c1c19] dark:text-[#F0E6D3] uppercase tracking-widest text-sm text-[#7e5700] dark:text-[#D4A843] font-bold border-b-2 border-[#7e5700] dark:border-[#D4A843] pb-1" href="#">About</a>
+<a class="font-serif text-[#1c1c19] dark:text-[#F0E6D3] uppercase tracking-widest text-sm text-[#1c1c19] dark:text-[#F0E6D3] hover:text-[#7e5700] dark:hover:text-[#D4A843] transition-colors duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4 text-[#7e5700] dark:text-[#D4A843]">
+<button class="hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="space-y-32 py-20 px-6 max-w-7xl mx-auto">
+<!-- About Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center" id="about">
+<div class="relative order-2 lg:order-1">
+<div class="aspect-square w-full max-w-md mx-auto relative">
+<div class="absolute inset-0 bg-primary/10 rounded-full -m-4 -z-10 blur-2xl"></div>
+<div class="w-full h-full rounded-full border-[12px] border-surface-container-high overflow-hidden shadow-xl">
+<img alt="Portrait of the store owner" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiT1pDiooUJdo2cA15iLZ-Ch1KCaNRK63088ukJtI0NGoZislnpc8uLANO4GIsrRx6uGt7qVG6Zu-tuONJwKD0jgHECnBZDKUHKQrZRxhBExrme2M4piHTWEsgi9DEEJqBIVkdeZVLVffqLqoCTT9IMe93QMAUuCLRWKfC9WD3FFnyNJyn8-V-dQUJa3FHPuvDz9832d9fmjatOKIAz3GzL8zckyhD9XGDfpE87qVQUwBqhX6BWCBVKIF8mz4NHCjL_AE42hhDDz58"/>
+</div>
+<div class="absolute -bottom-4 -right-4 bg-primary text-on-primary px-6 py-3 rounded-lg shadow-lg">
+<p class="font-headline italic text-lg">Rajendra Burlagadda</p>
+<p class="text-xs uppercase tracking-widest opacity-80">Founder &amp; Curator</p>
+</div>
+</div>
+</div>
+<div class="space-y-8 order-1 lg:order-2">
+<div class="space-y-4">
+<span class="text-primary font-label text-xs uppercase tracking-[0.2em] font-bold">Our Story</span>
+<h2 class="text-5xl font-headline text-on-surface leading-tight">Preserving the <span class="italic">Soul</span> of the Written Word.</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed font-light">
+                        Founded in a small attic filled with the scent of aged parchment and espresso, RAJENDRA Books began as a personal quest to find stories that challenge the spirit. Today, we curate a sanctuary for those who believe a book is more than just paper—it is a physical bridge to another era.
+                    </p>
+<p class="text-lg text-on-surface-variant leading-relaxed font-light">
+                        Every title on our shelves is hand-selected, verified for its historical resonance and aesthetic beauty. We don't just sell books; we curate legacies.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Stats Row -->
+<section class="bg-surface-container-low py-16 rounded-xl border border-outline-variant/10 shadow-sm">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-outline-variant/20">
+<div class="text-center px-4 py-6">
+<p class="text-4xl font-headline text-primary mb-2">500+</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant">Curated Titles</p>
+</div>
+<div class="text-center px-4 py-6">
+<p class="text-4xl font-headline text-primary mb-2">10+</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant">Years of Heritage</p>
+</div>
+<div class="text-center px-4 py-6">
+<p class="text-4xl font-headline text-primary mb-2">1000+</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant">Happy Readers</p>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="space-y-16" id="contact">
+<div class="text-center max-w-2xl mx-auto space-y-4">
+<span class="text-primary font-label text-xs uppercase tracking-[0.2em] font-bold">Contact</span>
+<h2 class="text-4xl font-headline text-on-surface">Get In Touch</h2>
+<p class="text-on-surface-variant font-light">We are always available for a literary consultation or to help you find a specific rare edition.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Contact Info Cards -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<div class="bg-surface-container h-full p-8 rounded-xl flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">call</span>
+</div>
+<div>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant mb-1">Call Us</p>
+<p class="text-xl font-headline">6303380923</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div class="overflow-hidden">
+<p class="text-xs uppercase tracking-widest text-on-surface-variant mb-1">Email</p>
+<p class="text-xl font-headline truncate">rajendraburlagadda02@gmail.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">public</span>
+</div>
+<div>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant mb-1">Instagram</p>
+<a class="text-xl font-headline text-primary hover:underline transition-all" href="https://instagram.com/rajendra_07v">@rajendra_07v</a>
+</div>
+</div>
+</div>
+<!-- Map Embed Placeholder -->
+<div class="mt-12 rounded-lg overflow-hidden h-48 relative border border-outline-variant/20">
+<div class="absolute inset-0 bg-surface-container-highest flex items-center justify-center grayscale opacity-60">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">map</span>
+</div>
+<img alt="Map location" class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="stylized architectural map of a historic city district with gold highlights and parchment texture" data-location="Hyderabad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJq2hgiMqmAT0EpqUSyJjtX42PJFm1M_DI2rhSwetHRlgDnnLodQ1iwOTFP50bkcdhR7gyV49by5K24s3QFmacYI3JqDztORhDMW6PZETPcs7msZvQI3KUvdf3dfoQzIt7jZ4clVlENYF9LXKunVsfET0ynfsfwZbxKR_XYx3veV3crwRRT4yn2j9VM1ZL_wN1BZ5ft1JNCRDq0KRwfL97_nLQDZxfIsV10FyJmZa5apKR9UPpSGq0bh6Ao8fdBUooLCvYl-oHnS8n"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary text-on-primary text-[10px] uppercase font-bold tracking-[0.2em] px-4 py-2 rounded shadow-xl">Our Flagship Gallery</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="lg:col-span-7 bg-surface-container-high p-8 md:p-12 rounded-xl">
+<form action="#" class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface border-none focus:ring-2 focus:ring-primary/20 rounded-lg py-4 px-4 text-on-surface placeholder-on-surface-variant/40" placeholder="Evelyn Thorne" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface border-none focus:ring-2 focus:ring-primary/20 rounded-lg py-4 px-4 text-on-surface placeholder-on-surface-variant/40" placeholder="evelyn@manuscript.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Your Message</label>
+<textarea class="w-full bg-surface border-none focus:ring-2 focus:ring-primary/20 rounded-lg py-4 px-4 text-on-surface placeholder-on-surface-variant/40 resize-none" placeholder="How can we assist you in your literary journey?" rows="6"></textarea>
+</div>
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary py-5 rounded-lg font-bold tracking-widest uppercase text-xs shadow-lg hover:shadow-primary/20 transition-all flex items-center justify-center gap-2 group" type="submit">
+                            Send Message
+                            <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">send</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1c1c19] dark:bg-[#0f0f1a] w-full border-t border-[#d3c4b1]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="space-y-2 text-center md:text-left">
+<div class="text-2xl font-serif text-[#F0E6D3] italic">RAJENDRA</div>
+<p class="font-sans text-[#F0E6D3] text-sm tracking-tight opacity-70 max-w-xs">A curated collection of the world's most evocative literature and vintage editions.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<a class="font-sans text-[#F0E6D3] text-sm tracking-tight text-[#F0E6D3]/70 hover:text-[#F0E6D3] hover:text-[#D4A843] transition-colors" href="#">Terms of Service</a>
+<a class="font-sans text-[#F0E6D3] text-sm tracking-tight text-[#F0E6D3]/70 hover:text-[#F0E6D3] hover:text-[#D4A843] transition-colors" href="#">Privacy Policy</a>
+<a class="font-sans text-[#F0E6D3] text-sm tracking-tight text-[#F0E6D3]/70 hover:text-[#F0E6D3] hover:text-[#D4A843] transition-colors" href="#">Shipping</a>
+<a class="font-sans text-[#F0E6D3] text-sm tracking-tight text-[#F0E6D3]/70 hover:text-[#F0E6D3] hover:text-[#D4A843] transition-colors" href="#">Returns</a>
+</div>
+<div class="text-center md:text-right space-y-4">
+<div class="flex gap-4 justify-center md:justify-end text-[#D4A843]">
+<span class="material-symbols-outlined opacity-80 hover:opacity-100 cursor-pointer">social_leaderboard</span>
+<span class="material-symbols-outlined opacity-80 hover:opacity-100 cursor-pointer">potted_plant</span>
+<span class="material-symbols-outlined opacity-80 hover:opacity-100 cursor-pointer">auto_stories</span>
+</div>
+<p class="font-sans text-[#F0E6D3] text-sm tracking-tight opacity-50">© 2025 RAJENDRA Books. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>

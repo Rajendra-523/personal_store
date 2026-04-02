@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Non-Fiction | RAJENDRA Books</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@300;400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f6f3ee",
+              "on-secondary-fixed-variant": "#594234",
+              "on-surface-variant": "#4f4537",
+              "on-background": "#1c1c19",
+              "surface-container-highest": "#e5e2dd",
+              "surface": "#fcf9f4",
+              "surface-tint": "#7e5700",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f4",
+              "secondary-container": "#fbd9c5",
+              "primary-fixed": "#ffdeac",
+              "inverse-surface": "#31302d",
+              "on-secondary-fixed": "#29170c",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "outline-variant": "#d3c4b1",
+              "surface-dim": "#dcdad5",
+              "primary-fixed-dim": "#f5bd5d",
+              "secondary-fixed": "#fedcc8",
+              "tertiary": "#795900",
+              "inverse-on-surface": "#f3f0eb",
+              "on-tertiary-fixed-variant": "#5b4300",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#e1c0ad",
+              "outline": "#817565",
+              "on-error-container": "#93000a",
+              "tertiary-container": "#c39935",
+              "on-secondary-container": "#775d4e",
+              "background": "#fcf9f4",
+              "on-primary-fixed": "#281900",
+              "error": "#ba1a1a",
+              "tertiary-fixed": "#ffdf9f",
+              "on-tertiary-fixed": "#261a00",
+              "on-surface": "#1c1c19",
+              "inverse-primary": "#f5bd5d",
+              "surface-container-high": "#ebe8e3",
+              "on-tertiary-container": "#473300",
+              "on-primary-container": "#4a3100",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#eec058",
+              "surface-variant": "#e5e2dd",
+              "surface-container": "#f0ede9",
+              "secondary": "#72594a",
+              "primary-container": "#c9963a",
+              "on-primary-fixed-variant": "#604100",
+              "primary": "#7e5700",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"],
+              "serif": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px -15px rgba(40, 25, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-[#1A1A2E]/80 backdrop-blur-md shadow-sm shadow-[#281900]/5">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full">
+<div class="font-serif text-2xl font-bold italic text-[#1c1c19] dark:text-[#F0E6D3]">RAJENDRA Books</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-serif text-lg tracking-tight text-[#1c1c19]/70 dark:text-[#F0E6D3]/70 hover:text-[#7e5700] transition-colors" href="#">Home</a>
+<a class="font-serif text-lg tracking-tight text-[#7e5700] dark:text-[#D4A843] font-semibold border-b-2 border-[#7e5700] dark:border-[#D4A843] pb-1" href="#">Books</a>
+<a class="font-serif text-lg tracking-tight text-[#1c1c19]/70 dark:text-[#F0E6D3]/70 hover:text-[#7e5700] transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden sm:block">
+<input class="bg-surface-container-high border-none rounded-lg px-4 py-2 text-sm w-48 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Search editions..." type="text"/>
+</div>
+<div class="flex gap-4 text-[#7e5700] dark:text-[#D4A843]">
+<button class="hover:opacity-80 transition-all duration-300 scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Layout -->
+<div class="flex min-h-screen pt-20">
+<!-- SideNavBar (Desktop) -->
+<aside class="hidden lg:flex fixed left-0 top-0 h-screen w-72 flex-col p-6 z-40 bg-[#fcf9f4] dark:bg-[#1A1A2E] shadow-xl shadow-[#281900]/10 border-r-0">
+<div class="mb-12 mt-20">
+<h2 class="font-serif text-xl text-[#1c1c19] dark:text-[#F0E6D3]">The Collection</h2>
+<p class="font-serif text-xs uppercase tracking-[0.2em] opacity-60 mt-1">Curated Editions</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 p-3 font-serif text-base uppercase tracking-widest text-[#1c1c19] dark:text-[#F0E6D3] opacity-60 hover:bg-[#7e5700]/10 hover:text-[#7e5700] transition-all duration-300 rounded-md" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span> Fiction
+                </a>
+<a class="flex items-center gap-4 p-3 font-serif text-base uppercase tracking-widest text-[#7e5700] dark:text-[#D4A843] bg-[#7e5700]/5 rounded-md transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span> Non-Fiction
+                </a>
+<a class="flex items-center gap-4 p-3 font-serif text-base uppercase tracking-widest text-[#1c1c19] dark:text-[#F0E6D3] opacity-60 hover:bg-[#7e5700]/10 hover:text-[#7e5700] transition-all duration-300 rounded-md" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span> Educational
+                </a>
+<a class="flex items-center gap-4 p-3 font-serif text-base uppercase tracking-widest text-[#1c1c19] dark:text-[#F0E6D3] opacity-60 hover:bg-[#7e5700]/10 hover:text-[#7e5700] transition-all duration-300 rounded-md" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span> Bestsellers
+                </a>
+<a class="flex items-center gap-4 p-3 font-serif text-base uppercase tracking-widest text-[#1c1c19] dark:text-[#F0E6D3] opacity-60 hover:bg-[#7e5700]/10 hover:text-[#7e5700] transition-all duration-300 rounded-md" href="#">
+<span class="material-symbols-outlined" data-icon="new_releases">new_releases</span> New Arrivals
+                </a>
+</nav>
+</aside>
+<!-- Main Canvas -->
+<main class="flex-1 lg:ml-72 p-8 md:p-12">
+<!-- Hero Section / Editorial Header -->
+<header class="max-w-6xl mx-auto mb-20 mt-10">
+<div class="flex flex-col md:flex-row gap-12 items-end">
+<div class="flex-1">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary mb-4 block">The Digital Curator</span>
+<h1 class="font-serif text-5xl md:text-7xl text-on-surface leading-tight font-light italic">
+                            The Weight <br/>of <span class="font-bold not-italic">Reality</span>
+</h1>
+<p class="mt-8 font-body text-lg text-on-surface-variant max-w-lg leading-relaxed">
+                            A curated assembly of the world's most profound non-fiction. From the archives of history to the intimacy of the memoir, each edition is chosen for its enduring voice.
+                        </p>
+</div>
+<div class="hidden md:block w-1/3 aspect-[3/4] bg-surface-container-high rounded-lg overflow-hidden editorial-shadow relative group">
+<img alt="Premium book cover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a luxury leather-bound book with gold embossed typography resting on a dark walnut table in a sunlit library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFtBgP0L3JSuT8FHEncGoPDGuGXz6gXBDt7FCwEnwiho5vAnLeFpLdffH4BtRSeo0KhUAUg-J_06zah0CYagisHp3kp1LIEMtyld1I3IJB9O3dxHfLkKB9SN3Rf7gY_AKS1i9KsDKkpHwCUlkMoGeRoKPyjvTaAFRH_xN-meZSSGBRncV6HZDeolqU8oDcRMTrlLSPfqsL9IVzwfHz47BG8Kdi-k73mr7OwZwO3x1miZaZ7nXuykNxAISuzgK-tONhxJIQKHx_f8b5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/40 to-transparent"></div>
+</div>
+</div>
+</header>
+<!-- Featured Trio (Asymmetric Grid) -->
+<section class="max-w-6xl mx-auto mb-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Feature 1: The Arch of Time -->
+<div class="md:col-span-7 flex flex-col md:flex-row gap-8 items-center bg-surface-container-low p-8 rounded-xl group">
+<div class="w-full md:w-1/2 aspect-[2/3] rounded-md overflow-hidden editorial-shadow">
+<img alt="Book cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artistic book cover featuring a minimalist sun rising over an ancient stone archway in sepia tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKcHrDeTw_ElEydUSnV7vgBYPJNd5k_mrZ4QxRaEpVwd2kwsxnP4fK_p9q8YFHyrXboxRUsvwytIiGOIJSp5k1nSFm0dEIPdqF5E6SH4Xoqb0477j_yoMBfXCiX7-scD5iXRAN5ISqQZd7Ue3EVaiFFZWJigcZZVtUdgs8i3q4CDjhgUQgbGHZX5CKeq_-V6gYIS2EmGQweyhqxQxfRLmCsh9Ykgi33khPhWnW_cnhH6Vtpi0cv6G39CoHHKF3ya4Oemw_8pacK0s_"/>
+</div>
+<div class="flex-1 space-y-4">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary">Historical Account</span>
+<h3 class="font-serif text-3xl font-bold leading-tight">The Arch of Time</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                An exhaustive exploration of architectural shifts across centuries, mapping the rise and fall of civilizations through their monuments.
+                            </p>
+<button class="text-primary font-medium text-sm flex items-center gap-2 group/btn">
+                                View Edition <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Feature 2: Velvet Evenings -->
+<div class="md:col-span-5 flex flex-col gap-6 mt-12">
+<div class="aspect-[4/5] bg-surface-container-high rounded-xl overflow-hidden editorial-shadow group">
+<img alt="Memoir cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Moody black and white portrait of an elderly writer's hands holding a pen over a parchment notebook" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi_L0SwHtoU9VwPeIIIDFuC2udI_rhfsyF9DrzAyZllSqqa28rdvcImmHTZx_fAGMJ238j5JUNSRIF1bNE51YRImNuaTTRcIQj1AeOdW8xqKpxuJjiXbQrMO3asIAXcEMrhSd0h57o11S-6VIBsreBn1tV1SXbepKrnRrQ7OSFzJCjMILtoVEFTgIWuU2Kxj0YtmmgZDe6ZReKpE5-9cXnHYTYEONJH1GzBIAir6IksMkzhj9sb2KhQB74oaVwfzomgc2VZxOXRHER"/>
+</div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl font-bold">Velvet Evenings</h3>
+<p class="font-body text-xs uppercase tracking-widest text-on-surface-variant">Memoirs of a Curator</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Curated Selection -->
+<section class="max-w-6xl mx-auto mb-32">
+<div class="flex justify-between items-baseline mb-12">
+<h2 class="font-serif text-3xl italic">The Curator’s Choice</h2>
+<a class="font-label text-xs uppercase tracking-widest border-b border-primary/30 pb-1 hover:border-primary transition-colors" href="#">See all Non-Fiction</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] mb-6 bg-surface-container overflow-hidden rounded-md transition-all duration-500 group-hover:-translate-y-2 editorial-shadow">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="Clean minimalist book design with thin serif typography and a single dried flower pressed against the cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCagNSL_UyG5R8Vt7LBlFnd4GgNfZJQcSyY5aRBoGAqFdzSet4bSzyxQAshy7sHneByiYIGgYvIKp7J0lMBv_njSgZ6zOaN4Y2Mi9j6JsPZP8cLb3VKIxQV7XVyp12QSeewdHThhi_VMaVtdoYqxhD2XwbEAeMulr8Yqj-Lg5ECCzNdRKSOtKzBWEbXxT2bZ6eDfsfbbY1KBBpy5FsAtuPVbHNll8p16TTodLJQtzy5PSr7mABiona88Wc49MIH_48PfVm0Lv1cNRQK"/>
+</div>
+<h4 class="font-serif text-lg font-bold">Beyond the Horizon</h4>
+<p class="text-xs text-on-surface-variant font-label mt-1 uppercase tracking-wider">Geopolitical Essay</p>
+<p class="text-primary font-serif italic mt-2">$42.00</p>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] mb-6 bg-surface-container overflow-hidden rounded-md transition-all duration-500 group-hover:-translate-y-2 editorial-shadow">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="Vintage library book spine texture with gold foil details and aged paper edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgvxzs3ZgBBEse2ynmYnoiyRFCSjCChsfTz6G-K91loJCbfvyD127ty3tg-I8pfPQ-ASb9U-U9MggXIDIy4H-uQ4iNotYnMASOaIHBjNdtXZ76a8gPaEuiPv5lyFBitXWD7qRstVyoALJxUNXG5-hONjr1hl_GzNNea03bUCFqUdrklAPmyYwr78d6gaHvShlRnDOMH--1oWnK2SQoEHw9e7qMdQ8hVr2eMeZqtddkPTha_BnkMYQHoT8Qr3bxGPkY9sjYtVcgDGvn"/>
+</div>
+<h4 class="font-serif text-lg font-bold">Silk &amp; Stone</h4>
+<p class="text-xs text-on-surface-variant font-label mt-1 uppercase tracking-wider">Trade Histories</p>
+<p class="text-primary font-serif italic mt-2">$38.00</p>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] mb-6 bg-surface-container overflow-hidden rounded-md transition-all duration-500 group-hover:-translate-y-2 editorial-shadow">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="Modern abstract cover art with soft brush strokes in cream, charcoal, and gold leaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClW2lINfBbUpnBVQz-ABFJz9fRSUpZgC1idGsl6HdrjPOkVTP5y4ZpMxFDWDDhcCA5Ss1JpD0g-K-SbaRo5ogJL7wafIbTF5Q7uZRvJHqtmN2LEhAa4HQVcR8R9m8GEvYLacvx2dOE6GqT1n1_atMrxl5_d0xfrEKq7Pdypdz3BsHoczD2VQhn1k1Os1NhVV9QoE6_QSXgyCl_aG3zqQigCrGvbqN_G_f9-59ma-2uVi9XSQJ5rnZq0YCQRlUODyAbqYbRsuB3POR-"/>
+</div>
+<h4 class="font-serif text-lg font-bold">The Silent Pulse</h4>
+<p class="text-xs text-on-surface-variant font-label mt-1 uppercase tracking-wider">Scientific Memoir</p>
+<p class="text-primary font-serif italic mt-2">$54.00</p>
+</div>
+<!-- Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] mb-6 bg-surface-container overflow-hidden rounded-md transition-all duration-500 group-hover:-translate-y-2 editorial-shadow">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="Bold typographic book cover for a collection of essays on dark olive background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn-310TTgPEDlU5HcSYx94Y8RhoyZPWgGznnyAZZbxGL1zsXxtdm8iTJWVl-90mkDJ-Z8sUOAGcIBYiNVsA4WLeGtoI2X2vdt9p8E3MwnyiGyBDESbIEESkd6PP5_GSRaLhu1-j2Q5vZsehypOX4poZl0D7ri5SeyXDBCtoSebS3lMM_CvgZC1lKVMZXbBMN7X6F92sHaw791k722j32B1zdp_qqgOV1PZbKPh9Wh-sEOw5-7_I0IW0yPP5whO_QP1xmpR2EowCahp"/>
+</div>
+<h4 class="font-serif text-lg font-bold">Infinite Dialogues</h4>
+<p class="text-xs text-on-surface-variant font-label mt-1 uppercase tracking-wider">Philosophical Essays</p>
+<p class="text-primary font-serif italic mt-2">$29.00</p>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA Section -->
+<section class="max-w-4xl mx-auto py-24 px-8 bg-surface-container rounded-2xl text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-32 h-32 bg-primary/5 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+<h2 class="font-serif text-4xl mb-6">Letters from the Library</h2>
+<p class="font-body text-on-surface-variant mb-10 max-w-lg mx-auto">
+                    Bi-weekly curations of rare findings, upcoming editions, and literary reflections delivered to your study.
+                </p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-1 bg-surface-bright border-none focus:ring-1 focus:ring-primary py-3 px-6 font-body text-sm rounded-lg outline-none" placeholder="Your email address" type="email"/>
+<button class="bg-gradient-to-br from-[#7e5700] to-[#c9963a] text-white font-label text-xs uppercase tracking-widest px-8 py-3 rounded-lg hover:shadow-lg transition-all active:scale-95">
+                        Subscribe
+                    </button>
+</form>
+</section>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-[#1c1c19] dark:bg-[#0a0a14] py-12 px-8 flex flex-col items-center gap-4">
+<div class="font-serif text-lg text-white">RAJENDRA Books</div>
+<div class="flex gap-8 my-4">
+<a class="font-sans text-xs uppercase tracking-widest text-white/50 hover:text-[#C9963A] transition-colors" href="#">Privacy Policy</a>
+<a class="font-sans text-xs uppercase tracking-widest text-white/50 hover:text-[#C9963A] transition-colors" href="#">Terms of Service</a>
+<a class="font-sans text-xs uppercase tracking-widest text-white/50 hover:text-[#C9963A] transition-colors" href="#">Shipping</a>
+</div>
+<p class="font-sans text-xs uppercase tracking-widest text-white/50">© 2024 RAJENDRA Books. The Digital Curator.</p>
+</footer>
+</body></html>
