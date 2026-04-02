@@ -1,6 +1,7 @@
 'use client';
 
 import { useCart } from '../CartContext';
+import ThemeToggle from '../ThemeToggle';
 
 export default function Page() {
   const { addToCart, totalItems } = useCart();
@@ -29,6 +30,7 @@ export default function Page() {
   <span className="absolute -top-2 -right-2 w-5 h-5 bg-amber-700 text-white text-[10px] font-bold rounded-full flex items-center justify-center">{totalItems}</span>
 )}
 </a>
+<ThemeToggle />
 </div>
 </div>
 </nav>

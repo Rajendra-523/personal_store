@@ -59,10 +59,95 @@
   --radius-full: 0.75rem;
 }
 
+/* ===== Dark Mode Color Overrides ===== */
+:root.dark {
+  --color-surface: #121212;
+  --color-background: #121212;
+  --color-on-surface: #e8e0d4;
+  --color-on-background: #e8e0d4;
+  --color-surface-container-lowest: #0a0a0a;
+  --color-surface-container-low: #1a1a1a;
+  --color-surface-container: #1e1e1e;
+  --color-surface-container-high: #252525;
+  --color-surface-container-highest: #2e2e2e;
+  --color-surface-bright: #1e1e1e;
+  --color-surface-dim: #0e0e0e;
+  --color-surface-variant: #2e2e2e;
+  --color-on-surface-variant: #c8bfb0;
+  --color-outline: #9a8e7e;
+  --color-outline-variant: #4a4238;
+  --color-inverse-surface: #e8e0d4;
+  --color-inverse-on-surface: #1c1c19;
+  --color-primary: #f5bd5d;
+  --color-on-primary: #3a2800;
+  --color-primary-container: #c9963a;
+  --color-on-primary-container: #ffecc8;
+  --color-secondary: #e1c0ad;
+  --color-on-secondary: #3e2a1e;
+  --color-secondary-container: #5a4234;
+  --color-on-secondary-container: #fedcc8;
+  --color-tertiary: #eec058;
+  --color-on-tertiary: #3a2800;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-surface-tint: #f5bd5d;
+  --color-inverse-primary: #7e5700;
+}
+
 body {
   font-family: var(--font-body);
   background-color: var(--color-background);
   color: var(--color-on-background);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===== Theme Toggle Button ===== */
+.theme-toggle-btn {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e5e2dd, #d3c4b1);
+  border: none;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+:root.dark .theme-toggle-btn {
+  background: linear-gradient(135deg, #2a2a3a, #1a1a2e);
+}
+
+.theme-toggle-knob {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5bd5d, #c9963a);
+  box-shadow: 0 2px 8px rgba(126, 87, 0, 0.3);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(0);
+}
+
+:root.dark .theme-toggle-knob {
+  transform: translateX(20px);
+  background: linear-gradient(135deg, #a0a0c0, #7070a0);
+  box-shadow: 0 2px 8px rgba(100, 100, 160, 0.4);
+}
+
+.theme-toggle-knob .material-symbols-outlined {
+  font-size: 14px;
+  color: #3a2800;
+}
+
+:root.dark .theme-toggle-knob .material-symbols-outlined {
+  color: #1a1a2e;
 }
 
 .font-serif {

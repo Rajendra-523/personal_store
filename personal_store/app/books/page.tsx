@@ -1,6 +1,7 @@
 'use client';
 
 import { useCart } from '../CartContext';
+import ThemeToggle from '../ThemeToggle';
 
 export default function Page() {
   const { addToCart, totalItems } = useCart();
@@ -25,7 +26,7 @@ export default function Page() {
 <a className="relative material-symbols-outlined text-[#7e5700] dark:text-[#D4A843] scale-95 duration-200 ease-in-out hover:opacity-70" href="/cart">shopping_cart{totalItems > 0 && (
   <span className="absolute -top-2 -right-2 w-5 h-5 bg-[#7e5700] text-white text-[10px] font-bold rounded-full flex items-center justify-center">{totalItems}</span>
 )}</a>
-<button className="material-symbols-outlined text-[#7e5700] dark:text-[#D4A843] scale-95 duration-200 ease-in-out hover:opacity-70" onClick={() => document.documentElement.classList.toggle('dark')}>contrast</button>
+<ThemeToggle />
 </div>
 </div>
 </nav>

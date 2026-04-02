@@ -1,6 +1,7 @@
 'use client';
 
 import { useCart } from '../CartContext';
+import ThemeToggle from '../ThemeToggle';
 
 export default function Page() {
   const { addToCart, totalItems } = useCart();
@@ -26,6 +27,7 @@ export default function Page() {
 <a className="hover:opacity-80 transition-all duration-300 scale-95 active:duration-150" href="/story">
 <span className="material-symbols-outlined">person</span>
 </a>
+<ThemeToggle />
 </div>
 </div>
 </nav>

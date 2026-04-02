@@ -2,6 +2,7 @@
 
 import { useCart, CartItem } from '../CartContext';
 import Link from 'next/link';
+import ThemeToggle from '../ThemeToggle';
 
 export default function CartPage() {
   const { items, removeFromCart, updateQuantity, clearCart, totalItems, totalPrice } = useCart();
@@ -26,6 +27,7 @@ export default function CartPage() {
                 <span className="absolute -top-2 -right-2 w-5 h-5 bg-[#7e5700] text-white text-[10px] font-bold rounded-full flex items-center justify-center">{totalItems}</span>
               )}
             </Link>
+            <ThemeToggle />
           </div>
         </div>
       </nav>
